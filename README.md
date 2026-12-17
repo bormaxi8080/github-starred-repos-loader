@@ -76,3 +76,7 @@ Example screen:
 ## Donates
 
 [![Buy Me a Coffee](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/osintech)
+
+## License
+
+The [MIT License](LICENSE) covers the original code in `pull.sh` and `pull2.sh`. The repositories you download retain their own terms. The Stack Overflow links in the scripts credit troubleshooting advice.
